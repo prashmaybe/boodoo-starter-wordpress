@@ -20,3 +20,9 @@ In `inc/enqueue.php`, set `BOODOO_USE_CDN` to `true` to load Boodoo from jsDeliv
 ## AI-Ready
 
 Includes `AGENTS.md` and follows Boodoo's semantic HTML conventions (`https://boodooframework.com/llms.txt`). You can also scaffold other platforms using `npx create-boodoo@latest`.
+
+## Links
+
+- **Website**: https://boodooframework.com/
+- **GitHub**: https://github.com/prashmaybe/boodoo
+- **npm**: https://www.npmjs.com/package/boodoo
