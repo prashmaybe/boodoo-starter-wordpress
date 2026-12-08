@@ -19,6 +19,7 @@ jobs:
       - uses: actions/setup-node@v4
         with:
           node-version: 20
-      - run: npm install
+          cache: npm
+      - run: npm ci
       - name: Verify Boodoo assets
-        run: test -f style.css && test -f node_modules/boodoo/dist/css/boodoo.min.css
+        run: test -f style.css && test -f node_modules/boodoo/dist/css/boodoo.min.css && test -f node_modules/boodoo/dist/js/boodoo.min.js
