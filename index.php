@@ -3,7 +3,7 @@
   <div class="row g-4">
     <?php if ( have_posts() ) : while ( have_posts() ) : the_post(); ?>
       <article id="post-<?php the_ID(); ?>" <?php post_class( 'col-md-6' ); ?>>
-        <div class="card h-100">
+        <div class="card">
           <div class="card-body">
             <h2 class="h4 card-title">
               <a href="<?php the_permalink(); ?>"><span><?php the_title(); ?></span></a>
