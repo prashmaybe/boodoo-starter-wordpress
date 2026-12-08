@@ -1,0 +1,22 @@
+/* Push fixed Boodoo navbars down when the WP Admin Bar is visible */
+body.admin-bar .navbar.fixed-top,
+body.admin-bar header.sticky {
+    top: 32px;
+}
+
+@media screen and (max-width: 782px) {
+    body.admin-bar .navbar.fixed-top,
+    body.admin-bar header.sticky {
+        top: 46px;
+    }
+}
+
+/* Support basic WordPress block alignments */
+.alignwide {
+    max-width: 1200px;
+    margin-inline: auto;
+}
+.alignfull {
+    width: 100%;
+    max-width: 100%;
+}

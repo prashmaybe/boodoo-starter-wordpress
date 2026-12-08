@@ -1,0 +1,9 @@
+{
+  "name": "boodoo-starter-wordpress",
+  "version": "1.0.0",
+  "description": "Official WordPress starter theme powered by Boodoo Framework",
+  "dependencies": {
+    "boodoo": "^1.4.0"
+  },
+  "license": "MIT"
+}
