@@ -26,3 +26,4 @@ Includes `AGENTS.md` and follows Boodoo's semantic HTML conventions (`https://bo
 - **Website**: https://boodooframework.com/
 - **GitHub**: https://github.com/prashmaybe/boodoo
 - **npm**: https://www.npmjs.com/package/boodoo
+- **Creator**: https://pebblebenders.com/
