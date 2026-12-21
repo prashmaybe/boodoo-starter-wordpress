@@ -3,7 +3,7 @@
   "version": "1.0.0",
   "description": "Official WordPress starter theme powered by Boodoo Framework",
   "dependencies": {
-    "boodoo": "^1.4.2"
+    "boodoo": "^1.4.4"
   },
   "license": "MIT"
 }
